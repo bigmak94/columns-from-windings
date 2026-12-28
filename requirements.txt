@@ -1,0 +1,8 @@
+# Python 3.10 or later; no graphics card. Written on Windows with Python 3.13, numpy 2.5.5, scipy 1.18.1, numba 0.68.1,
+# opencv-python-headless 5.1.0, tifffile 2026.12.12. The tests run on Linux, Windows and macOS (.github/workflows/tests.yml)
+numpy>=2.1
+scipy>=1.14
+numba>=0.61
+opencv-python-headless>=4.10.0.84
+tifffile>=2024.8
+imagecodecs>=2024.6

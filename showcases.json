@@ -1,0 +1,1027 @@
+{
+ "store": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com",
+ "showcases": {
+  "1667": {
+   "what": "PHerc. 1667: 19 published surfaces with their ink maps, joined, then cut into columns",
+   "minutes": 2,
+   "files": [
+    "PHerc1667/w011",
+    "PHerc1667/w012",
+    "PHerc1667/w013",
+    "PHerc1667/w018",
+    "PHerc1667/w023",
+    "PHerc1667/w028",
+    "PHerc1667/w029",
+    "PHerc1667/w030",
+    "PHerc1667/w031",
+    "PHerc1667/w032",
+    "PHerc1667/w033",
+    "PHerc1667/w034",
+    "PHerc1667/w035",
+    "PHerc1667/w036",
+    "PHerc1667/w037",
+    "PHerc1667/w038",
+    "PHerc1667/w039",
+    "PHerc1667/w040",
+    "PHerc1667/w041"
+   ],
+   "runs": [
+    [
+     "join_windings.py",
+     "{out}/joined",
+     "{data}/PHerc1667/w011={data}/PHerc1667/w011/ink.jpg",
+     "{data}/PHerc1667/w012={data}/PHerc1667/w012/ink.jpg",
+     "{data}/PHerc1667/w013={data}/PHerc1667/w013/ink.jpg",
+     "{data}/PHerc1667/w018={data}/PHerc1667/w018/ink.jpg",
+     "{data}/PHerc1667/w023={data}/PHerc1667/w023/ink.jpg",
+     "{data}/PHerc1667/w028={data}/PHerc1667/w028/ink.jpg",
+     "{data}/PHerc1667/w029={data}/PHerc1667/w029/ink.jpg",
+     "{data}/PHerc1667/w030={data}/PHerc1667/w030/ink.jpg",
+     "{data}/PHerc1667/w031={data}/PHerc1667/w031/ink.jpg",
+     "{data}/PHerc1667/w032={data}/PHerc1667/w032/ink.jpg",
+     "{data}/PHerc1667/w033={data}/PHerc1667/w033/ink.jpg",
+     "{data}/PHerc1667/w034={data}/PHerc1667/w034/ink.jpg",
+     "{data}/PHerc1667/w035={data}/PHerc1667/w035/ink.jpg",
+     "{data}/PHerc1667/w036={data}/PHerc1667/w036/ink.jpg",
+     "{data}/PHerc1667/w037={data}/PHerc1667/w037/ink.jpg",
+     "{data}/PHerc1667/w038={data}/PHerc1667/w038/ink.jpg",
+     "{data}/PHerc1667/w039={data}/PHerc1667/w039/ink.jpg",
+     "{data}/PHerc1667/w040={data}/PHerc1667/w040/ink.jpg",
+     "{data}/PHerc1667/w041={data}/PHerc1667/w041/ink.jpg",
+     "--um",
+     "7.91"
+    ],
+    [
+     "flat_columns.py",
+     "{out}/joined/long",
+     "{out}/joined/ink.tif",
+     "{out}/columns",
+     "--um",
+     "7.91",
+     "--scroll",
+     "PHerc1667"
+    ]
+   ]
+  },
+  "1667-merged": {
+   "what": "PHerc. 1667: the same ink maps laid onto the organisers' own merged surface, then cut into columns",
+   "minutes": 2,
+   "files": [
+    "PHerc1667/long",
+    "PHerc1667/w011",
+    "PHerc1667/w012",
+    "PHerc1667/w013",
+    "PHerc1667/w018",
+    "PHerc1667/w023",
+    "PHerc1667/w028",
+    "PHerc1667/w029",
+    "PHerc1667/w030",
+    "PHerc1667/w031",
+    "PHerc1667/w032",
+    "PHerc1667/w033",
+    "PHerc1667/w034",
+    "PHerc1667/w035",
+    "PHerc1667/w036",
+    "PHerc1667/w037",
+    "PHerc1667/w038",
+    "PHerc1667/w039",
+    "PHerc1667/w040",
+    "PHerc1667/w041"
+   ],
+   "runs": [
+    [
+     "carry_ink.py",
+     "{data}/PHerc1667/long",
+     "{out}/ink.png",
+     "{data}/PHerc1667/w011={data}/PHerc1667/w011/ink.jpg",
+     "{data}/PHerc1667/w012={data}/PHerc1667/w012/ink.jpg",
+     "{data}/PHerc1667/w013={data}/PHerc1667/w013/ink.jpg",
+     "{data}/PHerc1667/w018={data}/PHerc1667/w018/ink.jpg",
+     "{data}/PHerc1667/w023={data}/PHerc1667/w023/ink.jpg",
+     "{data}/PHerc1667/w028={data}/PHerc1667/w028/ink.jpg",
+     "{data}/PHerc1667/w029={data}/PHerc1667/w029/ink.jpg",
+     "{data}/PHerc1667/w030={data}/PHerc1667/w030/ink.jpg",
+     "{data}/PHerc1667/w031={data}/PHerc1667/w031/ink.jpg",
+     "{data}/PHerc1667/w032={data}/PHerc1667/w032/ink.jpg",
+     "{data}/PHerc1667/w033={data}/PHerc1667/w033/ink.jpg",
+     "{data}/PHerc1667/w034={data}/PHerc1667/w034/ink.jpg",
+     "{data}/PHerc1667/w035={data}/PHerc1667/w035/ink.jpg",
+     "{data}/PHerc1667/w036={data}/PHerc1667/w036/ink.jpg",
+     "{data}/PHerc1667/w037={data}/PHerc1667/w037/ink.jpg",
+     "{data}/PHerc1667/w038={data}/PHerc1667/w038/ink.jpg",
+     "{data}/PHerc1667/w039={data}/PHerc1667/w039/ink.jpg",
+     "{data}/PHerc1667/w040={data}/PHerc1667/w040/ink.jpg",
+     "{data}/PHerc1667/w041={data}/PHerc1667/w041/ink.jpg"
+    ],
+    [
+     "flat_columns.py",
+     "{data}/PHerc1667/long",
+     "{out}/ink.png",
+     "{out}/columns",
+     "--um",
+     "7.91",
+     "--scroll",
+     "PHerc1667"
+    ]
+   ]
+  },
+  "172": {
+   "what": "PHerc. 172: half a metre, one published strip",
+   "minutes": 1,
+   "files": [
+    "PHerc0172/strip5"
+   ],
+   "runs": [
+    [
+     "flat_columns.py",
+     "{data}/PHerc0172/strip5",
+     "{data}/PHerc0172/strip5/ink.jpg",
+     "{out}/columns",
+     "--um",
+     "7.91",
+     "--scroll",
+     "PHerc0172"
+    ]
+   ]
+  },
+  "172-none": {
+   "what": "PHerc. 172: another strip, on which hardly any ink is seen: the program says that it does not know the borders",
+   "minutes": 2,
+   "files": [
+    "PHerc0172/strip3"
+   ],
+   "runs": [
+    [
+     "flat_columns.py",
+     "{data}/PHerc0172/strip3",
+     "{data}/PHerc0172/strip3/ink.jpg",
+     "{out}/columns",
+     "--um",
+     "7.91",
+     "--scroll",
+     "PHerc0172"
+    ]
+   ]
+  },
+  "paris4": {
+   "what": "PHerc. Paris 4: the whole spiral output, 12 m; the borders of all columns, columns 130 to 153 as meshes and pictures",
+   "minutes": 4,
+   "files": [
+    "PHercParis4/spiral"
+   ],
+   "runs": [
+    [
+     "flat_columns.py",
+     "{data}/PHercParis4/spiral",
+     "{data}/PHercParis4/spiral/ink.tif",
+     "{out}/columns",
+     "--um",
+     "9.6",
+     "--scroll",
+     "PHercParis4",
+     "--columns",
+     "130-153"
+    ]
+   ]
+  },
+  "paris4-all": {
+   "what": "PHerc. Paris 4: the same with all 153 columns as meshes and pictures",
+   "minutes": 15,
+   "files": [
+    "PHercParis4/spiral"
+   ],
+   "runs": [
+    [
+     "flat_columns.py",
+     "{data}/PHercParis4/spiral",
+     "{data}/PHercParis4/spiral/ink.tif",
+     "{out}/columns",
+     "--um",
+     "9.6",
+     "--scroll",
+     "PHercParis4"
+    ]
+   ]
+  },
+  "846a": {
+   "what": "PHerc. 846A: all 86 windings of a damaged scroll as one surface, no ink; then once more with the loose pieces as far apart as the unrolling has put them",
+   "minutes": 6,
+   "files": [
+    "PHerc0846A"
+   ],
+   "runs": [
+    [
+     "join_windings.py",
+     "{out}/joined",
+     "{data}/PHerc0846A/w001",
+     "{data}/PHerc0846A/w002",
+     "{data}/PHerc0846A/w003",
+     "{data}/PHerc0846A/w004",
+     "{data}/PHerc0846A/w005",
+     "{data}/PHerc0846A/w006",
+     "{data}/PHerc0846A/w007",
+     "{data}/PHerc0846A/w008",
+     "{data}/PHerc0846A/w009",
+     "{data}/PHerc0846A/w010",
+     "{data}/PHerc0846A/w011",
+     "{data}/PHerc0846A/w012",
+     "{data}/PHerc0846A/w013",
+     "{data}/PHerc0846A/w014",
+     "{data}/PHerc0846A/w015",
+     "{data}/PHerc0846A/w016",
+     "{data}/PHerc0846A/w017",
+     "{data}/PHerc0846A/w018",
+     "{data}/PHerc0846A/w019",
+     "{data}/PHerc0846A/w020",
+     "{data}/PHerc0846A/w021",
+     "{data}/PHerc0846A/w022",
+     "{data}/PHerc0846A/w023",
+     "{data}/PHerc0846A/w024",
+     "{data}/PHerc0846A/w025",
+     "{data}/PHerc0846A/w026",
+     "{data}/PHerc0846A/w027",
+     "{data}/PHerc0846A/w028",
+     "{data}/PHerc0846A/w029",
+     "{data}/PHerc0846A/w030",
+     "{data}/PHerc0846A/w031",
+     "{data}/PHerc0846A/w032",
+     "{data}/PHerc0846A/w033",
+     "{data}/PHerc0846A/w034",
+     "{data}/PHerc0846A/w035",
+     "{data}/PHerc0846A/w036",
+     "{data}/PHerc0846A/w037",
+     "{data}/PHerc0846A/w038",
+     "{data}/PHerc0846A/w039",
+     "{data}/PHerc0846A/w040",
+     "{data}/PHerc0846A/w041",
+     "{data}/PHerc0846A/w042",
+     "{data}/PHerc0846A/w043",
+     "{data}/PHerc0846A/w044",
+     "{data}/PHerc0846A/w045",
+     "{data}/PHerc0846A/w046",
+     "{data}/PHerc0846A/w047",
+     "{data}/PHerc0846A/w048",
+     "{data}/PHerc0846A/w049",
+     "{data}/PHerc0846A/w050",
+     "{data}/PHerc0846A/w051",
+     "{data}/PHerc0846A/w052",
+     "{data}/PHerc0846A/w053",
+     "{data}/PHerc0846A/w054",
+     "{data}/PHerc0846A/w055",
+     "{data}/PHerc0846A/w056",
+     "{data}/PHerc0846A/w057",
+     "{data}/PHerc0846A/w058",
+     "{data}/PHerc0846A/w059",
+     "{data}/PHerc0846A/w060",
+     "{data}/PHerc0846A/w061",
+     "{data}/PHerc0846A/w062",
+     "{data}/PHerc0846A/w063",
+     "{data}/PHerc0846A/w064",
+     "{data}/PHerc0846A/w065",
+     "{data}/PHerc0846A/w066",
+     "{data}/PHerc0846A/w067",
+     "{data}/PHerc0846A/w068",
+     "{data}/PHerc0846A/w069",
+     "{data}/PHerc0846A/w070",
+     "{data}/PHerc0846A/w071",
+     "{data}/PHerc0846A/w072",
+     "{data}/PHerc0846A/w073",
+     "{data}/PHerc0846A/w074",
+     "{data}/PHerc0846A/w075",
+     "{data}/PHerc0846A/w076",
+     "{data}/PHerc0846A/w077",
+     "{data}/PHerc0846A/w078",
+     "{data}/PHerc0846A/w079",
+     "{data}/PHerc0846A/w080",
+     "{data}/PHerc0846A/w081",
+     "{data}/PHerc0846A/w082",
+     "{data}/PHerc0846A/w083",
+     "{data}/PHerc0846A/w084",
+     "{data}/PHerc0846A/w085",
+     "{data}/PHerc0846A/w086",
+     "--um",
+     "9.362"
+    ],
+    [
+     "join_windings.py",
+     "{out}/as_laid",
+     "{data}/PHerc0846A/w001",
+     "{data}/PHerc0846A/w002",
+     "{data}/PHerc0846A/w003",
+     "{data}/PHerc0846A/w004",
+     "{data}/PHerc0846A/w005",
+     "{data}/PHerc0846A/w006",
+     "{data}/PHerc0846A/w007",
+     "{data}/PHerc0846A/w008",
+     "{data}/PHerc0846A/w009",
+     "{data}/PHerc0846A/w010",
+     "{data}/PHerc0846A/w011",
+     "{data}/PHerc0846A/w012",
+     "{data}/PHerc0846A/w013",
+     "{data}/PHerc0846A/w014",
+     "{data}/PHerc0846A/w015",
+     "{data}/PHerc0846A/w016",
+     "{data}/PHerc0846A/w017",
+     "{data}/PHerc0846A/w018",
+     "{data}/PHerc0846A/w019",
+     "{data}/PHerc0846A/w020",
+     "{data}/PHerc0846A/w021",
+     "{data}/PHerc0846A/w022",
+     "{data}/PHerc0846A/w023",
+     "{data}/PHerc0846A/w024",
+     "{data}/PHerc0846A/w025",
+     "{data}/PHerc0846A/w026",
+     "{data}/PHerc0846A/w027",
+     "{data}/PHerc0846A/w028",
+     "{data}/PHerc0846A/w029",
+     "{data}/PHerc0846A/w030",
+     "{data}/PHerc0846A/w031",
+     "{data}/PHerc0846A/w032",
+     "{data}/PHerc0846A/w033",
+     "{data}/PHerc0846A/w034",
+     "{data}/PHerc0846A/w035",
+     "{data}/PHerc0846A/w036",
+     "{data}/PHerc0846A/w037",
+     "{data}/PHerc0846A/w038",
+     "{data}/PHerc0846A/w039",
+     "{data}/PHerc0846A/w040",
+     "{data}/PHerc0846A/w041",
+     "{data}/PHerc0846A/w042",
+     "{data}/PHerc0846A/w043",
+     "{data}/PHerc0846A/w044",
+     "{data}/PHerc0846A/w045",
+     "{data}/PHerc0846A/w046",
+     "{data}/PHerc0846A/w047",
+     "{data}/PHerc0846A/w048",
+     "{data}/PHerc0846A/w049",
+     "{data}/PHerc0846A/w050",
+     "{data}/PHerc0846A/w051",
+     "{data}/PHerc0846A/w052",
+     "{data}/PHerc0846A/w053",
+     "{data}/PHerc0846A/w054",
+     "{data}/PHerc0846A/w055",
+     "{data}/PHerc0846A/w056",
+     "{data}/PHerc0846A/w057",
+     "{data}/PHerc0846A/w058",
+     "{data}/PHerc0846A/w059",
+     "{data}/PHerc0846A/w060",
+     "{data}/PHerc0846A/w061",
+     "{data}/PHerc0846A/w062",
+     "{data}/PHerc0846A/w063",
+     "{data}/PHerc0846A/w064",
+     "{data}/PHerc0846A/w065",
+     "{data}/PHerc0846A/w066",
+     "{data}/PHerc0846A/w067",
+     "{data}/PHerc0846A/w068",
+     "{data}/PHerc0846A/w069",
+     "{data}/PHerc0846A/w070",
+     "{data}/PHerc0846A/w071",
+     "{data}/PHerc0846A/w072",
+     "{data}/PHerc0846A/w073",
+     "{data}/PHerc0846A/w074",
+     "{data}/PHerc0846A/w075",
+     "{data}/PHerc0846A/w076",
+     "{data}/PHerc0846A/w077",
+     "{data}/PHerc0846A/w078",
+     "{data}/PHerc0846A/w079",
+     "{data}/PHerc0846A/w080",
+     "{data}/PHerc0846A/w081",
+     "{data}/PHerc0846A/w082",
+     "{data}/PHerc0846A/w083",
+     "{data}/PHerc0846A/w084",
+     "{data}/PHerc0846A/w085",
+     "{data}/PHerc0846A/w086",
+     "--um",
+     "9.362",
+     "--as-laid"
+    ]
+   ]
+  }
+ },
+ "archives": {
+  "PHerc0846A": [
+   "https://github.com/ArcheyChen/herculaneum-first-pass-sheets/releases/download/v1.0.0/PHerc0846A-windings.tar.xz",
+   88042524,
+   "156a6dbc30c3187206862aeb7cfd40786153f084ef2e6fbb5ca9e4f2f9b776fb",
+   86
+  ]
+ },
+ "files": {
+  "PHerc1667/w013": {
+   "x.tif": [
+    "PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/mesh/20240304141531-on-20231117161658-7.91um.tifxyz/x.tif",
+    2298942,
+    "eb67d23084ce168abcefeee8db84cea0b34bb09168aabf9a19df5e814afbfe62"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/mesh/20240304141531-on-20231117161658-7.91um.tifxyz/y.tif",
+    2315154,
+    "c3b51afed8e06934b83075108b8d9e6db5357636c1e1846a21312353b83b7cd2"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/mesh/20240304141531-on-20231117161658-7.91um.tifxyz/z.tif",
+    1931570,
+    "6014104c90eb496bf1194f7f2509f33f9dc89381cff757d3cc6318a627d80dd4"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/mesh/20240304141531-on-20231117161658-7.91um.tifxyz/meta.json",
+    293,
+    "b61d026c76d644d5a90d75fd4c87f0e929c13baf0b8675a7b0dd49616c20fca4"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/ink-detection/downsampled/PHerc1667-20240304141531-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    3560121,
+    "03f5c756a6cec903f4891ef3675c233ae581510f9fa0ea9a637abf8c3d317bb9"
+   ]
+  },
+  "PHerc1667/w018": {
+   "x.tif": [
+    "PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/mesh/20240304144031-on-20231117161658-7.91um.tifxyz/x.tif",
+    2842806,
+    "671ee8a0cf3410fe4fd27a064b1cbdc2a68ebb5315f952d26d6b967b18e86100"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/mesh/20240304144031-on-20231117161658-7.91um.tifxyz/y.tif",
+    2867332,
+    "7806d222530b6420d6259a100eb0318da558c754d34d6144584f18db9cd25a76"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/mesh/20240304144031-on-20231117161658-7.91um.tifxyz/z.tif",
+    2382956,
+    "bcc99a18f3f4894ee2773e23783e5e0e21fd6705bc80df776431bd62f30a1c0e"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/mesh/20240304144031-on-20231117161658-7.91um.tifxyz/meta.json",
+    295,
+    "a31ae3ad2e0d4b4a9702c6738f002ba094ba68fae1f2981b9f64e8cd280dc15d"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/ink-detection/downsampled/PHerc1667-20240304144031-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    4270531,
+    "8f447d82fa22ad6242ceae07778d0ec864c591f074312def90822e94edc57630"
+   ]
+  },
+  "PHerc1667/w023": {
+   "x.tif": [
+    "PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/mesh/20240304161941-on-20231117161658-7.91um.tifxyz/x.tif",
+    2892310,
+    "703054e5079c7c245e81cdbe07e4730dc2bae7fce4a8d936c24199ee80f99f85"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/mesh/20240304161941-on-20231117161658-7.91um.tifxyz/y.tif",
+    2914858,
+    "71e81da8ac95d27f7973d9e1c85b3026cc4a2efbe8fcf0e502149d81e2a86851"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/mesh/20240304161941-on-20231117161658-7.91um.tifxyz/z.tif",
+    2390868,
+    "6a4a320c32ca32866c5ff1e4f8fb5479716c5ff4ad765505e62c11010666afe4"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/mesh/20240304161941-on-20231117161658-7.91um.tifxyz/meta.json",
+    295,
+    "4ae6729b728f7c4a3e19490f8145faf66b465c714a3506f492a77c1ff6563f71"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/ink-detection/downsampled/PHerc1667-20240304161941-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    4874995,
+    "197f59e28b4491181809bf2bccedebf4c1bdfe9849d711c64d7b085f4a405c6f"
+   ]
+  },
+  "PHerc1667/w012": {
+   "x.tif": [
+    "PHerc1667/segments/20251206103305-w012_20251206103305555_flatboi/mesh/20251206103305-on-20231117161658-7.91um.tifxyz/x.tif",
+    406334,
+    "cffe5ccc3b86d2f88e8a4e126dc00eead2557961e2b10c8572fc3aaa3456f1c1"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20251206103305-w012_20251206103305555_flatboi/mesh/20251206103305-on-20231117161658-7.91um.tifxyz/y.tif",
+    408632,
+    "9b53c4b2b016c5030a10db99697c14aa87a9c4e9478a4ee5ed6d2cf7d12c9341"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20251206103305-w012_20251206103305555_flatboi/mesh/20251206103305-on-20231117161658-7.91um.tifxyz/z.tif",
+    351230,
+    "a897425b07ab18555cf88a5a90c8473d609b720196fced0d704d7cf44b342cd6"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20251206103305-w012_20251206103305555_flatboi/mesh/20251206103305-on-20231117161658-7.91um.tifxyz/meta.json",
+    287,
+    "68451c2d53d4bc7eb92015ab396030dd51685d8731e645629c221ac99b2dea6b"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20251206103305-w012_20251206103305555_flatboi/ink-detection/downsampled/PHerc1667-20251206103305-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    559127,
+    "e86d284b380300e808e172321aea2122684d94c6c691e87b1f41ee541c214506"
+   ]
+  },
+  "PHerc1667/w028": {
+   "x.tif": [
+    "PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/mesh/20251208130119-on-20231117161658-7.91um.tifxyz/x.tif",
+    750288,
+    "86f693e2116707ac6b536674dfa1119e5d2f03865f20fc46148f7e0f5dcaf335"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/mesh/20251208130119-on-20231117161658-7.91um.tifxyz/y.tif",
+    746476,
+    "89d79b851aa240bdf679bcb38669d395c3ad7fbdb54cb8648bc82e0c818a2a50"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/mesh/20251208130119-on-20231117161658-7.91um.tifxyz/z.tif",
+    617682,
+    "e20bf1d0574662da435f1c356df1f35eb5e647d0efc1ab86eb084734f1805e07"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/mesh/20251208130119-on-20231117161658-7.91um.tifxyz/meta.json",
+    288,
+    "8541ecd40b1ebde86381585283ed6f6e61f36f78ac07b5283745d37ac3cabc05"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/ink-detection/downsampled/PHerc1667-20251208130119-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    1586743,
+    "e3339eca94f22bd8400339e6f75ba835d8c1140405dadd6210c463b19145ad12"
+   ]
+  },
+  "PHerc1667/w029": {
+   "x.tif": [
+    "PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi/mesh/20251212185248-on-20231117161658-7.91um.tifxyz/x.tif",
+    785286,
+    "4c758f96aa693d767a4e540e7225cdc2bc0bafe0cdc901b0d32c6042ce810eb4"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi/mesh/20251212185248-on-20231117161658-7.91um.tifxyz/y.tif",
+    781604,
+    "b9dc24446ea7c598fd8c6543f49576c541bac46f2a75e78e0986ab08bdac8bd5"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi/mesh/20251212185248-on-20231117161658-7.91um.tifxyz/z.tif",
+    650140,
+    "4edc27061e1165898a81cb179623ab4a2a925a9b6a26e68052ed8382a8481a12"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi/mesh/20251212185248-on-20231117161658-7.91um.tifxyz/meta.json",
+    294,
+    "6cda03b2d7384127cf23a5436af8afd637c980e1250768913236681340528d5b"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi/ink-detection/downsampled/PHerc1667-20251212185248-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    1593801,
+    "f70107458e49a58b600d8bfe484a0cdfde01017b56a8fa94778f8c5616c46b85"
+   ]
+  },
+  "PHerc1667/w030": {
+   "x.tif": [
+    "PHerc1667/segments/20251220020000-w030_2025122002_flatboi/mesh/20251220020000-on-20231117161658-7.91um.tifxyz/x.tif",
+    787886,
+    "730538af03a6e30466abe828a41901eaa060d34f403d6295bb53b156ca8ae289"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20251220020000-w030_2025122002_flatboi/mesh/20251220020000-on-20231117161658-7.91um.tifxyz/y.tif",
+    785146,
+    "6b44ddbc8a5bb7a0317a3fd97fb67dd6301acdee44a4574f5268f8a3a980c788"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20251220020000-w030_2025122002_flatboi/mesh/20251220020000-on-20231117161658-7.91um.tifxyz/z.tif",
+    649154,
+    "c1af86edda1b8d8604a95593ed9669b232163abb7d68741587d5c165282e40fc"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20251220020000-w030_2025122002_flatboi/mesh/20251220020000-on-20231117161658-7.91um.tifxyz/meta.json",
+    293,
+    "80ccc5429daad8171dbd813db71f551692f713adc71f3ccfeb322aa05a55bd76"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20251220020000-w030_2025122002_flatboi/ink-detection/downsampled/PHerc1667-20251220020000-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    1334977,
+    "06bb816696c8a8cd31d892a50ba93131ebd36a50ccaf5940e232bfdf208f3817"
+   ]
+  },
+  "PHerc1667/w031": {
+   "x.tif": [
+    "PHerc1667/segments/20251223230000-w031_2025122323_flatboi/mesh/20251223230000-on-20231117161658-7.91um.tifxyz/x.tif",
+    720812,
+    "c72dc78e2ffb778ed1cbdadc6f634b2adc40a22f6bb5b7ff6843beea7ed73a87"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20251223230000-w031_2025122323_flatboi/mesh/20251223230000-on-20231117161658-7.91um.tifxyz/y.tif",
+    717090,
+    "609d11bc9eb81eda632060bbf01906c0486794a3c3e936423fda60bd8fe39638"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20251223230000-w031_2025122323_flatboi/mesh/20251223230000-on-20231117161658-7.91um.tifxyz/z.tif",
+    606362,
+    "d08b0ba0518779f52247e7946959ce0757b4bdc79d941856263bbf315c98ec25"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20251223230000-w031_2025122323_flatboi/mesh/20251223230000-on-20231117161658-7.91um.tifxyz/meta.json",
+    294,
+    "a5778438899b88cd5bf723d92c349f5a97dfe83aeef162ff4c9c7914921a5a2b"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20251223230000-w031_2025122323_flatboi/ink-detection/downsampled/PHerc1667-20251223230000-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    1224190,
+    "58380c58c3de894f9f69ebe33598aae223e72364fe933973e496dd1e0130adc7"
+   ]
+  },
+  "PHerc1667/w032": {
+   "x.tif": [
+    "PHerc1667/segments/20260105050000-w032_2026010505_flatboi/mesh/20260105050000-on-20231117161658-7.91um.tifxyz/x.tif",
+    748304,
+    "b7c676e7a8b648ebb9b1d4dafea4f077a2d297e224536667f41d1323bf40ef4d"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20260105050000-w032_2026010505_flatboi/mesh/20260105050000-on-20231117161658-7.91um.tifxyz/y.tif",
+    745614,
+    "6f5e2c534d10dc7d8d4afc9e541c932fda0404a43946cd83d0ba58399b87ad91"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20260105050000-w032_2026010505_flatboi/mesh/20260105050000-on-20231117161658-7.91um.tifxyz/z.tif",
+    634624,
+    "8cfd4a97e1a2d2e628574a405c79c42b96ef2b4c866dbfef21fc4a207fe3a153"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20260105050000-w032_2026010505_flatboi/mesh/20260105050000-on-20231117161658-7.91um.tifxyz/meta.json",
+    293,
+    "9e6c676b73b7b72ec9c6466a80cd5e10fb5759ad7722f98851ed6ff3e0193cd8"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20260105050000-w032_2026010505_flatboi/ink-detection/downsampled/PHerc1667-20260105050000-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    1273939,
+    "6bca3eb22a5cd003fbaaca3355196aa96ba2608d0e5a96087e25f22039f57452"
+   ]
+  },
+  "PHerc1667/w011": {
+   "x.tif": [
+    "PHerc1667/segments/20260108140509-w011_20260108140509268_flatboi/mesh/20260108140509-on-20231117161658-7.91um.tifxyz/x.tif",
+    379838,
+    "9a17eddda7ba13e64f6fda854b7bddfa98655dc27a1f05c0fbc9cf41311559d4"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20260108140509-w011_20260108140509268_flatboi/mesh/20260108140509-on-20231117161658-7.91um.tifxyz/y.tif",
+    381390,
+    "d7570b53a0a7058ae94cf296540c07c01897268bf23d492586807d0ef52b247b"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20260108140509-w011_20260108140509268_flatboi/mesh/20260108140509-on-20231117161658-7.91um.tifxyz/z.tif",
+    328744,
+    "786aae730673e379b8984ce5c448a831727814348c1f73fa085ad11947235c94"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20260108140509-w011_20260108140509268_flatboi/mesh/20260108140509-on-20231117161658-7.91um.tifxyz/meta.json",
+    290,
+    "75607d2176dc6b630b4ff7f28b2f0ccea0ae08405700e3159451ffcbf44ea714"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20260108140509-w011_20260108140509268_flatboi/ink-detection/downsampled/PHerc1667-20260108140509-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    506050,
+    "8a9bdf0f013c672439273af33e547833d903cf5aa6707bce30742fb9a94c54df"
+   ]
+  },
+  "PHerc1667/w033": {
+   "x.tif": [
+    "PHerc1667/segments/20260110010000-w033_2026011001_flatboi/mesh/20260110010000-on-20231117161658-7.91um.tifxyz/x.tif",
+    657864,
+    "41b9444b2862de5e998cc82a24c8251cb73e626fc5646dc71c53a9e5fea0e13f"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20260110010000-w033_2026011001_flatboi/mesh/20260110010000-on-20231117161658-7.91um.tifxyz/y.tif",
+    658212,
+    "1e669bbcdda8e5b8aa4667142aeaf45bd92e25fc58408b8d7a436c67f42f0606"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20260110010000-w033_2026011001_flatboi/mesh/20260110010000-on-20231117161658-7.91um.tifxyz/z.tif",
+    550784,
+    "221a204ff1dac3d6374edb637274b7a499167b0c81ec8188038b94171f12d477"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20260110010000-w033_2026011001_flatboi/mesh/20260110010000-on-20231117161658-7.91um.tifxyz/meta.json",
+    293,
+    "259df17c9fcbc628aa26c3f6f0c433dc6084080df5880b082967623b3aa592f4"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20260110010000-w033_2026011001_flatboi/ink-detection/downsampled/PHerc1667-20260110010000-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    1117742,
+    "b7f25329a62fb7b028238776e40af8c57c3f4c0d3d4aa149531dcf47f98521cb"
+   ]
+  },
+  "PHerc1667/w034": {
+   "x.tif": [
+    "PHerc1667/segments/20260115160000-w034_2026011516_flatboi/mesh/20260115160000-on-20231117161658-7.91um.tifxyz/x.tif",
+    644226,
+    "67b6d31e20773ba9d471e3cd88ea9ef279c314b6df768cc901938b666b658860"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20260115160000-w034_2026011516_flatboi/mesh/20260115160000-on-20231117161658-7.91um.tifxyz/y.tif",
+    644018,
+    "d1c74a25d8a32e1830b79623b83ddeb382c4fba28736a7ccf0e2e8fcc470092e"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20260115160000-w034_2026011516_flatboi/mesh/20260115160000-on-20231117161658-7.91um.tifxyz/z.tif",
+    542538,
+    "13d85aefd9706df1cf11ecd79220ff519d3d55d8b2f2f9c0e3bb243bd9363248"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20260115160000-w034_2026011516_flatboi/mesh/20260115160000-on-20231117161658-7.91um.tifxyz/meta.json",
+    284,
+    "e988bf2a6ae06de0a1dd740075347941911588c0d9cafa3026b802f2a3634d34"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20260115160000-w034_2026011516_flatboi/ink-detection/downsampled/PHerc1667-20260115160000-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    1016617,
+    "ae285d74e8e8201f162188cc49855cfb0cabc57252c51241fcedd815dc80b7ff"
+   ]
+  },
+  "PHerc1667/w035": {
+   "x.tif": [
+    "PHerc1667/segments/20260116230000-w035_2026011623_flatboi/mesh/20260116230000-on-20231117161658-7.91um.tifxyz/x.tif",
+    686746,
+    "dc59d07cefcd06e6935584e77d595dc86ca0a4413e2118e8a3acad3bb35c267d"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20260116230000-w035_2026011623_flatboi/mesh/20260116230000-on-20231117161658-7.91um.tifxyz/y.tif",
+    688074,
+    "262da20267ed5a18f25ac490af038fa89236302506116becbeb7c1d40743256d"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20260116230000-w035_2026011623_flatboi/mesh/20260116230000-on-20231117161658-7.91um.tifxyz/z.tif",
+    577668,
+    "efd5afdb3baa6b38f6120ade4208e84671e8604c5178bc75de2f35a823b61df0"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20260116230000-w035_2026011623_flatboi/mesh/20260116230000-on-20231117161658-7.91um.tifxyz/meta.json",
+    294,
+    "bd4d86a4d60d16b5e51ef410bd2c2b40e06ec56c8f3360726444bc849b220f42"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20260116230000-w035_2026011623_flatboi/ink-detection/downsampled/PHerc1667-20260116230000-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    1062688,
+    "73dc938ed463cc702fa86f3feaba98dc5b8a32f2119a17e733f482e12871b247"
+   ]
+  },
+  "PHerc1667/w036": {
+   "x.tif": [
+    "PHerc1667/segments/20260119120000-w036_2026011912_flatboi/mesh/20260119120000-on-20231117161658-7.91um.tifxyz/x.tif",
+    676476,
+    "2240f2860be5b9f9e79bd7341d44fbd5189cae9fe373c9e0654bd64ae779c431"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20260119120000-w036_2026011912_flatboi/mesh/20260119120000-on-20231117161658-7.91um.tifxyz/y.tif",
+    681478,
+    "ac7533c74da81c4dc3dd9b8531634496bb28169641460f8fadc2a3296d167446"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20260119120000-w036_2026011912_flatboi/mesh/20260119120000-on-20231117161658-7.91um.tifxyz/z.tif",
+    584260,
+    "0d5b8be96567abd481f5cecd19f467acb6d49e2538d2a4a9faafba09065e5902"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20260119120000-w036_2026011912_flatboi/mesh/20260119120000-on-20231117161658-7.91um.tifxyz/meta.json",
+    296,
+    "96ab6a46fff38e7301140d92f397c8ba35f05e59d516ca16f858e4a774dbd643"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20260119120000-w036_2026011912_flatboi/ink-detection/downsampled/PHerc1667-20260119120000-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    1107995,
+    "70c0085bba64acbde88be5824604ca514d75ae8495c65718ea21b4df270d9e11"
+   ]
+  },
+  "PHerc1667/w037": {
+   "x.tif": [
+    "PHerc1667/segments/20260123230000-w037_2026012323_flatboi/mesh/20260123230000-on-20231117161658-7.91um.tifxyz/x.tif",
+    563114,
+    "883e16bbf1f39faab802070b3e523aee2712b8d68f7471ded8e27ef695c729ef"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20260123230000-w037_2026012323_flatboi/mesh/20260123230000-on-20231117161658-7.91um.tifxyz/y.tif",
+    568626,
+    "48c6d2465c6374e0fa0abe70dcc270d621caaa2d21bd7a65938e8f3151521581"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20260123230000-w037_2026012323_flatboi/mesh/20260123230000-on-20231117161658-7.91um.tifxyz/z.tif",
+    476172,
+    "3588e0a77b615581a54e9ea683786e4b6e0ebcd8adee11bcb9e43e7b58c2f5ef"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20260123230000-w037_2026012323_flatboi/mesh/20260123230000-on-20231117161658-7.91um.tifxyz/meta.json",
+    293,
+    "302cdd1d9fca2a9f878f28232e64cf08e998e8e4a8646b29fe00a3c52bf50a77"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20260123230000-w037_2026012323_flatboi/ink-detection/downsampled/PHerc1667-20260123230000-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    760223,
+    "4f461dd921ad94d19716c1277065aa89405ef80aa70533a63f8ae846087ed8e0"
+   ]
+  },
+  "PHerc1667/w038": {
+   "x.tif": [
+    "PHerc1667/segments/20260128140000-w038_2026012814_flatboi/mesh/20260128140000-on-20231117161658-7.91um.tifxyz/x.tif",
+    613388,
+    "daf29b14e11169cc983437e0d02d45f5615577bf9217bf455a090753426c4417"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20260128140000-w038_2026012814_flatboi/mesh/20260128140000-on-20231117161658-7.91um.tifxyz/y.tif",
+    622496,
+    "3b7a0479712c06271847d1713a8f72dab1352ed852ed38f726b6f0af72fe096f"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20260128140000-w038_2026012814_flatboi/mesh/20260128140000-on-20231117161658-7.91um.tifxyz/z.tif",
+    525820,
+    "43a02b1ceaf6df10a964fa3759778a454c35cad83bebd7d900a749ddaeb9ddb4"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20260128140000-w038_2026012814_flatboi/mesh/20260128140000-on-20231117161658-7.91um.tifxyz/meta.json",
+    294,
+    "f81b76bc37bf9d3dd6258be778deacea66a9ceeb777f8243e4bb6799dfdf4417"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20260128140000-w038_2026012814_flatboi/ink-detection/downsampled/PHerc1667-20260128140000-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    728379,
+    "b7e660b05937a9ef48e2d016f00f77324344cc533eaf0c0248bda554bbe643c1"
+   ]
+  },
+  "PHerc1667/w039": {
+   "x.tif": [
+    "PHerc1667/segments/20260130150000-w039_2026013015_flatboi/mesh/20260130150000-on-20231117161658-7.91um.tifxyz/x.tif",
+    634634,
+    "21632811d8631e5ac634f99b1e9241218d33325f07ad3533cd9e49f5542a262b"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20260130150000-w039_2026013015_flatboi/mesh/20260130150000-on-20231117161658-7.91um.tifxyz/y.tif",
+    639440,
+    "2e2b36a205cb542a9a463e784ba9784a79bb4e3c7389cbe6556fd349fb9d544e"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20260130150000-w039_2026013015_flatboi/mesh/20260130150000-on-20231117161658-7.91um.tifxyz/z.tif",
+    544694,
+    "1bab22fe770c885e3e89f35c784a9090cf44fbc445cd4b5c4112e3418dedaddb"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20260130150000-w039_2026013015_flatboi/mesh/20260130150000-on-20231117161658-7.91um.tifxyz/meta.json",
+    295,
+    "3b7505e58b32fed0992c3550d32334ef01966606f583e0486687873f3b7f8189"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20260130150000-w039_2026013015_flatboi/ink-detection/downsampled/PHerc1667-20260130150000-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    734178,
+    "f51790dc68a33c7582fd12c18f46ff9e39307d78f9f3865c4bcb64e8cfc52c03"
+   ]
+  },
+  "PHerc1667/w040": {
+   "x.tif": [
+    "PHerc1667/segments/20260203210000-w040_2026020321_flatboi/mesh/20260203210000-on-20231117161658-7.91um.tifxyz/x.tif",
+    529646,
+    "7d93c9bb9bf7e8c6ba50e2be73a7a17972f7578360c2ce707dcd59346ac223ad"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20260203210000-w040_2026020321_flatboi/mesh/20260203210000-on-20231117161658-7.91um.tifxyz/y.tif",
+    539682,
+    "a002e0497cc36b919d18611c0561f531953803150bd0feba0edd7f253acba405"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20260203210000-w040_2026020321_flatboi/mesh/20260203210000-on-20231117161658-7.91um.tifxyz/z.tif",
+    451336,
+    "ae6ca667cfb44259ab1d1c0859202b394a3a0b437fda3193079689db098aa9c9"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20260203210000-w040_2026020321_flatboi/mesh/20260203210000-on-20231117161658-7.91um.tifxyz/meta.json",
+    291,
+    "894718e8aab0016a4deb719bf2ec086212c34f5e2d08d3974f2fd23fce2f3303"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20260203210000-w040_2026020321_flatboi/ink-detection/downsampled/PHerc1667-20260203210000-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    594398,
+    "16c84aef48f4def6747a32c2b810e6ef911b7e734a012c7696c0e6b08971bb4d"
+   ]
+  },
+  "PHerc1667/w041": {
+   "x.tif": [
+    "PHerc1667/segments/20260205070000-w041_2026020507_flatboi/mesh/20260205070000-on-20231117161658-7.91um.tifxyz/x.tif",
+    441770,
+    "92a44e50ebf4bf2bded914e7da53f7b31e8bbd62174ffc6bf2f29cece11e84fa"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20260205070000-w041_2026020507_flatboi/mesh/20260205070000-on-20231117161658-7.91um.tifxyz/y.tif",
+    456166,
+    "4d4714008dc166930f79426d1f318798980196c4d35fd07c68105a95645664ff"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20260205070000-w041_2026020507_flatboi/mesh/20260205070000-on-20231117161658-7.91um.tifxyz/z.tif",
+    378536,
+    "41e074eec6ac2da5245f792590d59530504a8444ff1adb23795827b9c789cb4d"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20260205070000-w041_2026020507_flatboi/mesh/20260205070000-on-20231117161658-7.91um.tifxyz/meta.json",
+    297,
+    "366a2d651cfa0cb084a49edf47a3480ecf4f25a692711738585a56cc83d1a94c"
+   ],
+   "ink.jpg": [
+    "PHerc1667/segments/20260205070000-w041_2026020507_flatboi/ink-detection/downsampled/PHerc1667-20260205070000-2.399um-0.22m-78keV-volume-20251217075048-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    486426,
+    "ad70b909a59b55de89c66ebd5ec7fb2893d0a89d103ee4bd98ae4ffaf8faa8ba"
+   ]
+  },
+  "PHerc1667/long": {
+   "x.tif": [
+    "PHerc1667/segments/20260612121456-w011_20260108140509268_merged_v4_flatboi_straightened_v4/mesh/20260612121456-on-20231117161658-7.91um.tifxyz/x.tif",
+    14104846,
+    "3b880bd1d1deb42a60d13aa00e594d6d23f375e18f6ddfa09921fae1e93b96a9"
+   ],
+   "y.tif": [
+    "PHerc1667/segments/20260612121456-w011_20260108140509268_merged_v4_flatboi_straightened_v4/mesh/20260612121456-on-20231117161658-7.91um.tifxyz/y.tif",
+    14191938,
+    "520b5e0c86afe433909bb3304367d07d4664c59c5631efe7f2316a3ed71985c6"
+   ],
+   "z.tif": [
+    "PHerc1667/segments/20260612121456-w011_20260108140509268_merged_v4_flatboi_straightened_v4/mesh/20260612121456-on-20231117161658-7.91um.tifxyz/z.tif",
+    11981496,
+    "92d9da5a1749e777abfab97afa6c749cc3894bb6fb57a7de1829296ecb78280b"
+   ],
+   "meta.json": [
+    "PHerc1667/segments/20260612121456-w011_20260108140509268_merged_v4_flatboi_straightened_v4/mesh/20260612121456-on-20231117161658-7.91um.tifxyz/meta.json",
+    296,
+    "0823af109335cce098c9381654a31eaae05737568bccfc330e66e71171ac6f59"
+   ]
+  },
+  "PHercParis4/spiral": {
+   "meta.json": [
+    "PHercParis4/segments/20260926044226-spiral-output-generation-19/mesh/intermediate/tifxyz_normalized/meta.json",
+    24260,
+    "0af32a21bf0d759a96b8d6b8b170b8f50693632c92fd87487eb666bf12d1a7bc"
+   ],
+   "x.tif": [
+    "PHercParis4/segments/20260926044226-spiral-output-generation-19/mesh/intermediate/tifxyz_normalized/x.tif",
+    217635584,
+    "44efd92dabb63f6f03a026eb95335f59cb1929a6a3fc63dc8a9fe1dd3fd3b679"
+   ],
+   "y.tif": [
+    "PHercParis4/segments/20260926044226-spiral-output-generation-19/mesh/intermediate/tifxyz_normalized/y.tif",
+    217635584,
+    "49ceeb606b8e6ece0aee71e9bcf084025f67fb911b913837aaad7a5a097b8db3"
+   ],
+   "z.tif": [
+    "PHercParis4/segments/20260926044226-spiral-output-generation-19/mesh/intermediate/tifxyz_normalized/z.tif",
+    217635584,
+    "fda1e08b3558412debbe87caa4cbe5b3242f71633d03f8ff1fdd284041a1b8ba"
+   ],
+   "ink.tif": [
+    "PHercParis4/segments/20260926044226-spiral-output-generation-19/ink-detection/PHercParis4-20260926044226-2.4um-0.22m-78keV-volume-20260411134726-20260915161132-hecate-9.6um-L2-l64-accmax4-reverse-scale0.125-area.tif",
+    125939513,
+    "bb40df41cad772b4d39c3056081f2982cc8843888bc5f780f00b3fc3b25051b7"
+   ]
+  },
+  "PHerc0172/strip5": {
+   "x.tif": [
+    "PHerc0172/segments/20251115002745-auto_grown_20251115002740308_5_flatboi/mesh/20251115002745-on-20241024131838-7.91um.tifxyz/x.tif",
+    4984716,
+    "9e3500ea8d479cbfa19cf5c9a87e55f9daa41cf3fdf10836eed64fd4363308ec"
+   ],
+   "y.tif": [
+    "PHerc0172/segments/20251115002745-auto_grown_20251115002740308_5_flatboi/mesh/20251115002745-on-20241024131838-7.91um.tifxyz/y.tif",
+    5206098,
+    "5f1daa8913bfb96af18bdf0227613e1dba6ad22ff20e7e814cd24e7b3b5eab18"
+   ],
+   "z.tif": [
+    "PHerc0172/segments/20251115002745-auto_grown_20251115002740308_5_flatboi/mesh/20251115002745-on-20241024131838-7.91um.tifxyz/z.tif",
+    4057890,
+    "c00b0e0748b383ecd841d74a2d381f4a5169fdff6a4b928eec4c487dafa4bd20"
+   ],
+   "meta.json": [
+    "PHerc0172/segments/20251115002745-auto_grown_20251115002740308_5_flatboi/mesh/20251115002745-on-20241024131838-7.91um.tifxyz/meta.json",
+    290,
+    "393ddf7f7a422f11424207407dedcf2ce016fa4a4e15b5b21d2f98ebe9d92662"
+   ],
+   "ink.jpg": [
+    "PHerc0172/segments/20251115002745-auto_grown_20251115002740308_5_flatboi/ink-detection/downsampled/PHerc0172-20251115002745-7.91um-53keV-volume-20241024131838-20251222202946-timesformer_scroll5_november19-tile64-stride16-ds8.jpg",
+    2396680,
+    "999256c0f94c113311fc76fb247a1849628b5776977cf09e4ece3848dbd2ffa8"
+   ]
+  },
+  "PHerc0172/strip3": {
+   "x.tif": [
+    "PHerc0172/segments/20251115002743-auto_grown_20251115002740308_3_flatboi/mesh/20251115002743-on-20241024131838-7.91um.tifxyz/x.tif",
+    4643232,
+    "b2103c935b9c84b95022bace01a237f51157399b47cb7f8a5c6ccde9c413aa9e"
+   ],
+   "y.tif": [
+    "PHerc0172/segments/20251115002743-auto_grown_20251115002740308_3_flatboi/mesh/20251115002743-on-20241024131838-7.91um.tifxyz/y.tif",
+    4867120,
+    "b4c05969961a2275b6835d92f423dcb87b51b0bd658fe0020ebd6cb32f936f41"
+   ],
+   "z.tif": [
+    "PHerc0172/segments/20251115002743-auto_grown_20251115002740308_3_flatboi/mesh/20251115002743-on-20241024131838-7.91um.tifxyz/z.tif",
+    3762066,
+    "f440eb88cc0c435ab2432be073011920d49ad4918c49d3b1968b2d7ca845deee"
+   ],
+   "meta.json": [
+    "PHerc0172/segments/20251115002743-auto_grown_20251115002740308_3_flatboi/mesh/20251115002743-on-20241024131838-7.91um.tifxyz/meta.json",
+    294,
+    "de76313f61baaaa4dc2b36006e83366cd739a3a232c30723f6e6f20fa8907e3e"
+   ],
+   "ink.jpg": [
+    "PHerc0172/segments/20251115002743-auto_grown_20251115002740308_3_flatboi/ink-detection/downsampled/PHerc0172-20251115002743-7.91um-53keV-volume-20241024131838-20251222202946-timesformer_scroll5_november19-tile64-stride16-ds8.jpg",
+    2372704,
+    "e619d686f8cefd4b15345bc2990621dc9e2a5aed63de08bd3e3b0a4661c8e153"
+   ]
+  }
+ }
+}
